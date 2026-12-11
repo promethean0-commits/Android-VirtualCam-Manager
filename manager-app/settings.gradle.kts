@@ -14,4 +14,4 @@ dependencyResolutionManagement {
     }
 }
 rootProject.name = "VirtualCamManager"
-include(":app")
+include(":manager-app")
